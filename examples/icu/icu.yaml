@@ -13,11 +13,21 @@ constants:
       B: 4
       C: 2
 
+# M.b.v. batches kun je meerdere runs in één keer draaien
+batches:
+- grid:
+  - beds.slots:
+      # 'range' goes from first to second value, inclusive, increasing by 'step'.
+      #   So, for this example the values will be 4, 12 and 20.
+      range: [150, 250]
+      step: 10
+runs_per_batch: 1
+
 # Parameters van het scenario, slots: x definieert het aantal bedden
 resources:
   - beds:
       resource_type: bed
-      slots: 150
+      slots: 175
       data_id: ICU
       plot_options:
         title: ICU
